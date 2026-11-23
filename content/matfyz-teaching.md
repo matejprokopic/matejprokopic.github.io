@@ -24,7 +24,7 @@ Na úkoly se bude používat sova, připojit se můžete [zde](https://owl.mff.c
 | 2. listopadu|[Stáhnout PDF](/pdf/cv8.pdf)|
 | 9. listopadu |žádné nové příklady|
 | 16. listopadu |[Stáhnout PDF](/pdf/cv9.pdf)|
-| 23. listopadu ||
+| 23. listopadu |[Stáhnout PDF](/pdf/cv10.pdf)|
 | 30. listopadu ||
 | 7. prosince ||
 | 14. prosince ||
